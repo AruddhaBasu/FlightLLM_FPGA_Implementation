@@ -1,0 +1,1806 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+    read_verilog -sv -I rtl rtl/defs.vh rtl/dsp48_mac.v rtl/sparse_mux.v rtl/dsp_group.v rtl/oau.v reports/timing/vpu_K8.v;
+    hierarchy -top vpu;
+    synth -flatten -top vpu;
+    tee -o reports/timing/K8_stat.txt stat;
+    tee -o reports/timing/K8_ltp.txt ltp -noff' --
+
+1. Executing Verilog-2005 frontend: rtl/defs.vh
+Parsing SystemVerilog input from `rtl/defs.vh' to AST representation.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/dsp48_mac.v
+Parsing SystemVerilog input from `rtl/dsp48_mac.v' to AST representation.
+Generating RTLIL representation for module `\dsp48_mac'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/sparse_mux.v
+Parsing SystemVerilog input from `rtl/sparse_mux.v' to AST representation.
+Generating RTLIL representation for module `\sparse_mux'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/dsp_group.v
+Parsing SystemVerilog input from `rtl/dsp_group.v' to AST representation.
+Generating RTLIL representation for module `\dsp_group'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/oau.v
+Parsing SystemVerilog input from `rtl/oau.v' to AST representation.
+Generating RTLIL representation for module `\oau'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: reports/timing/vpu_K8.v
+Parsing SystemVerilog input from `reports/timing/vpu_K8.v' to AST representation.
+Generating RTLIL representation for module `\vpu'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     \oau
+Used module:     \dsp_group
+Used module:         \dsp48_mac
+Used module:     \sparse_mux
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+
+7.2. Executing AST frontend in derive mode using pre-parsed AST for module `\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Generating RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Reprocessing module dsp_group because instantiated module $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac has become available.
+Generating RTLIL representation for module `\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+
+7.3. Executing AST frontend in derive mode using pre-parsed AST for module `\oau'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Generating RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+
+7.4. Executing AST frontend in derive mode using pre-parsed AST for module `\dsp_group'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Generating RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+
+7.5. Executing AST frontend in derive mode using pre-parsed AST for module `\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Generating RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Reprocessing module vpu because instantiated module $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau has become available.
+Generating RTLIL representation for module `\vpu'.
+
+7.6. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     \oau
+Used module:     \dsp_group
+Used module:         \dsp48_mac
+Used module:     \sparse_mux
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+
+7.7. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         \dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+
+7.8. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+
+7.9. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+Removing unused module `\dsp_group'.
+Removing unused module `\oau'.
+Removing unused module `\sparse_mux'.
+Removing unused module `\dsp48_mac'.
+Removed 4 unused modules.
+
+8. Executing SYNTH pass.
+
+8.1. Executing HIERARCHY pass (managing design hierarchy).
+
+8.1.1. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+
+8.1.2. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+Removed 0 unused modules.
+
+8.2. Executing PROC pass (convert processes to netlists).
+
+8.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+8.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+8.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 83 assignments to connections.
+
+8.2.4. Executing PROC_INIT pass (extract init attributes).
+
+8.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+8.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+8.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.$proc$rtl/dsp_group.v:0$127'.
+Creating decoders for process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+
+8.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.\c[0]' from process `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.$proc$rtl/dsp_group.v:0$127'.
+No latch inferred for signal `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.\c[1]' from process `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.$proc$rtl/dsp_group.v:0$127'.
+No latch inferred for signal `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.\c[2]' from process `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.$proc$rtl/dsp_group.v:0$127'.
+No latch inferred for signal `\vpu.\g_cin[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_cin[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\g_acc[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\lsp[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\msp[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\L_in[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\H_in[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_a[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\rn_b[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\zsel[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[0]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[1]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[2]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[3]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[4]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[5]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[6]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+No latch inferred for signal `\vpu.\oau_at[7]' from process `\vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+
+8.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+8.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+8.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.$proc$rtl/dsp_group.v:0$127'.
+Removing empty process `vpu.$proc$reports/timing/vpu_K8.v:0$291'.
+Cleaned up 0 empty switches.
+
+8.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux.
+Optimizing module $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau.
+<suppressed ~1 debug messages>
+Optimizing module $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac.
+<suppressed ~1 debug messages>
+Optimizing module $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.
+Optimizing module vpu.
+<suppressed ~14 debug messages>
+
+8.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux.
+Deleting now unused module $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau.
+Deleting now unused module $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac.
+Deleting now unused module $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group.
+<suppressed ~50 debug messages>
+
+8.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+<suppressed ~124 debug messages>
+
+8.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+Removed 0 unused cells and 606 unused wires.
+<suppressed ~45 debug messages>
+
+8.6. Executing CHECK pass (checking for obvious problems).
+Checking module vpu...
+Found and reported 0 problems.
+
+8.7. Executing OPT pass (performing simple optimizations).
+
+8.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \vpu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~54 debug messages>
+
+8.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \vpu.
+Performed a total of 0 changes.
+
+8.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.7.9. Finished OPT passes. (There is nothing left to do.)
+
+8.8. Executing FSM pass (extract and optimize FSM).
+
+8.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+8.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+8.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+8.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+8.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+8.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+8.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+8.9. Executing OPT pass (performing simple optimizations).
+
+8.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \vpu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~54 debug messages>
+
+8.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \vpu.
+Performed a total of 0 changes.
+
+8.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.9.9. Finished OPT passes. (There is nothing left to do.)
+
+8.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[0].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[4].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[8].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[4].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[8].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[3].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[7].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[3].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[7].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[2].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[6].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[2].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[6].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[1].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[5].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[1].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[5].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[0].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 2 bits (of 32) from port B of cell vpu.$add$reports/timing/vpu_K8.v:144$319 ($add).
+Removed top 2 bits (of 32) from port B of cell vpu.$add$reports/timing/vpu_K8.v:144$325 ($add).
+Removed top 2 bits (of 32) from port B of cell vpu.$add$reports/timing/vpu_K8.v:144$331 ($add).
+Removed top 2 bits (of 32) from port B of cell vpu.$add$reports/timing/vpu_K8.v:144$337 ($add).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[9].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[9].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[10].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[10].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[11].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[11].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[12].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[12].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[13].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[13].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[14].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[14].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[15].u_mux_a.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Removed top 25 bits (of 32) from port B of cell vpu.$flatten\gen_mux[15].u_mux_b.$shiftx$rtl/sparse_mux.v:0$130 ($shiftx).
+Converting cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add) from unsigned to signed.
+Removed top 13 bits (of 48) from port A of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 12 bits (of 48) from port Y of cell vpu.$flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Converting cell vpu.$flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113 ($sub) from unsigned to signed.
+Removed top 12 bits (of 48) from port A of cell vpu.$flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 11 bits (of 48) from port Y of cell vpu.$flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[0].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[0].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[1].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[1].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[1].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[2].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[2].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[2].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[3].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[3].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[3].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add) from unsigned to signed.
+Removed top 13 bits (of 48) from port A of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 12 bits (of 48) from port Y of cell vpu.$flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Converting cell vpu.$flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113 ($sub) from unsigned to signed.
+Removed top 12 bits (of 48) from port A of cell vpu.$flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 11 bits (of 48) from port Y of cell vpu.$flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[4].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[4].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[5].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[5].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[5].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[6].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[6].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[6].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Converting cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Converting cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add) from unsigned to signed.
+Removed top 22 bits (of 48) from port A of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Removed top 21 bits (of 48) from port Y of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+Converting cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul) from unsigned to signed.
+Removed top 21 bits (of 48) from port A of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 40 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port Y of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 13 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+Removed top 16 bits (of 48) from port B of cell vpu.$flatten\gen_group[7].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+Removed top 14 bits (of 32) from port A of cell vpu.$flatten\gen_group[7].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 14 bits (of 32) from port B of cell vpu.$flatten\gen_group[7].u_oau.$eq$rtl/oau.v:32$111 ($eq).
+Removed top 11 bits (of 30) from port B of cell vpu.$add$reports/timing/vpu_K8.v:144$319 ($add).
+
+8.11. Executing PEEPOPT pass (run peephole optimizers).
+
+8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module vpu:
+  creating $macc model for $add$reports/timing/vpu_K8.v:143$318 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:143$324 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:143$330 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:143$336 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:144$319 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:144$325 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:144$331 ($add).
+  creating $macc model for $add$reports/timing/vpu_K8.v:144$337 ($add).
+  creating $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[1].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[2].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[3].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[5].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[6].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  creating $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94 ($add).
+  creating $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  creating $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  creating $macc model for $flatten\gen_group[7].u_oau.$sub$rtl/oau.v:34$113 ($sub).
+  merging $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 into $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 into $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 into $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 into $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 into $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 into $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  merging $macc model for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 into $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97.
+  creating $alu model for $macc $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[3].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[2].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[6].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[1].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[5].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[7].u_oau.$sub$rtl/oau.v:34$113.
+  creating $alu model for $macc $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:144$337.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:144$331.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:144$325.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:144$319.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:143$336.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:143$330.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:143$324.
+  creating $alu model for $macc $add$reports/timing/vpu_K8.v:143$318.
+  creating $macc cell for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$388
+  creating $macc cell for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$389
+  creating $macc cell for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$390
+  creating $macc cell for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$391
+  creating $macc cell for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$392
+  creating $macc cell for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$393
+  creating $macc cell for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$394
+  creating $macc cell for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:41$97: $auto$alumacc.cc:365:replace_macc$395
+  creating $alu cell for $add$reports/timing/vpu_K8.v:143$318: $auto$alumacc.cc:495:replace_alu$396
+  creating $alu cell for $add$reports/timing/vpu_K8.v:143$324: $auto$alumacc.cc:495:replace_alu$399
+  creating $alu cell for $add$reports/timing/vpu_K8.v:143$330: $auto$alumacc.cc:495:replace_alu$402
+  creating $alu cell for $add$reports/timing/vpu_K8.v:143$336: $auto$alumacc.cc:495:replace_alu$405
+  creating $alu cell for $add$reports/timing/vpu_K8.v:144$319: $auto$alumacc.cc:495:replace_alu$408
+  creating $alu cell for $add$reports/timing/vpu_K8.v:144$325: $auto$alumacc.cc:495:replace_alu$411
+  creating $alu cell for $add$reports/timing/vpu_K8.v:144$331: $auto$alumacc.cc:495:replace_alu$414
+  creating $alu cell for $add$reports/timing/vpu_K8.v:144$337: $auto$alumacc.cc:495:replace_alu$417
+  creating $alu cell for $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$420
+  creating $alu cell for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$423
+  creating $alu cell for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$426
+  creating $alu cell for $flatten\gen_group[7].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$429
+  creating $alu cell for $flatten\gen_group[0].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$432
+  creating $alu cell for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$435
+  creating $alu cell for $flatten\gen_group[5].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$438
+  creating $alu cell for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$441
+  creating $alu cell for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$444
+  creating $alu cell for $flatten\gen_group[1].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$447
+  creating $alu cell for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$450
+  creating $alu cell for $flatten\gen_group[6].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$453
+  creating $alu cell for $flatten\gen_group[4].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$456
+  creating $alu cell for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$459
+  creating $alu cell for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$462
+  creating $alu cell for $flatten\gen_group[2].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$465
+  creating $alu cell for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$468
+  creating $alu cell for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$471
+  creating $alu cell for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$474
+  creating $alu cell for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$477
+  creating $alu cell for $flatten\gen_group[3].u_oau.$sub$rtl/oau.v:34$113: $auto$alumacc.cc:495:replace_alu$480
+  creating $alu cell for $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$483
+  creating $alu cell for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$486
+  creating $alu cell for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$add$rtl/dsp48_mac.v:37$94: $auto$alumacc.cc:495:replace_alu$489
+  created 32 $alu and 8 $macc cells.
+
+8.14. Executing SHARE pass (SAT-based resource sharing).
+Found 16 cells in module vpu that may be considered for resource sharing.
+  Analyzing resource sharing options for $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97
+    Found cell that is never activated: $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97
+    Found cell that is never activated: $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97
+    Found cell that is never activated: $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97
+    Found cell that is never activated: $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97
+    Found cell that is never activated: $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97
+    Found cell that is never activated: $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul):
+    Found cell that is never activated: $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95
+    Cell is never active. Sharing is pointless, we simply remove it.
+Removing 22 cells in module vpu:
+  Removing cell $flatten\gen_group[0].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[0].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[1].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  Removing cell $flatten\gen_group[1].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[2].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  Removing cell $flatten\gen_group[2].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[3].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  Removing cell $flatten\gen_group[3].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[4].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[4].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[5].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  Removing cell $flatten\gen_group[5].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[6].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  Removing cell $flatten\gen_group[6].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+  Removing cell $flatten\gen_group[7].u_dg.\gen_dsp[0].u_dsp.$add$rtl/dsp48_mac.v:41$97 ($add).
+  Removing cell $flatten\gen_group[7].u_dg.\gen_dsp[1].u_dsp.$mul$rtl/dsp48_mac.v:38$95 ($mul).
+
+8.15. Executing OPT pass (performing simple optimizations).
+
+8.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \vpu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~54 debug messages>
+
+8.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \vpu.
+Performed a total of 0 changes.
+
+8.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.15.9. Finished OPT passes. (There is nothing left to do.)
+
+8.16. Executing MEMORY pass.
+
+8.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.18. Executing OPT pass (performing simple optimizations).
+
+8.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+<suppressed ~176 debug messages>
+
+8.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.18.5. Finished fast OPT passes.
+
+8.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+8.20. Executing OPT pass (performing simple optimizations).
+
+8.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \vpu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~54 debug messages>
+
+8.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \vpu.
+    Consolidated identical input bits for $mux cell $flatten\gen_group[0].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[0].u_oau.lo
+      New ports: A={ \gen_group[0].u_oau.acc_in [17] \gen_group[0].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[0].u_oau.lo [18:0]
+      New connections: \gen_group[0].u_oau.lo [31:19] = { \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] \gen_group[0].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[1].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[1].u_oau.lo
+      New ports: A={ \gen_group[1].u_oau.acc_in [17] \gen_group[1].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[1].u_oau.lo [18:0]
+      New connections: \gen_group[1].u_oau.lo [31:19] = { \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] \gen_group[1].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[2].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[2].u_oau.lo
+      New ports: A={ \gen_group[2].u_oau.acc_in [17] \gen_group[2].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[2].u_oau.lo [18:0]
+      New connections: \gen_group[2].u_oau.lo [31:19] = { \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] \gen_group[2].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[3].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[3].u_oau.lo
+      New ports: A={ \gen_group[3].u_oau.acc_in [17] \gen_group[3].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[3].u_oau.lo [18:0]
+      New connections: \gen_group[3].u_oau.lo [31:19] = { \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] \gen_group[3].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[4].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[4].u_oau.lo
+      New ports: A={ \gen_group[4].u_oau.acc_in [17] \gen_group[4].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[4].u_oau.lo [18:0]
+      New connections: \gen_group[4].u_oau.lo [31:19] = { \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] \gen_group[4].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[5].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[5].u_oau.lo
+      New ports: A={ \gen_group[5].u_oau.acc_in [17] \gen_group[5].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[5].u_oau.lo [18:0]
+      New connections: \gen_group[5].u_oau.lo [31:19] = { \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] \gen_group[5].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[6].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[6].u_oau.lo
+      New ports: A={ \gen_group[6].u_oau.acc_in [17] \gen_group[6].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[6].u_oau.lo [18:0]
+      New connections: \gen_group[6].u_oau.lo [31:19] = { \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] \gen_group[6].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $flatten\gen_group[7].u_oau.$ternary$rtl/oau.v:32$112:
+      Old ports: A={ \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17:0] }, B=131072, Y=\gen_group[7].u_oau.lo
+      New ports: A={ \gen_group[7].u_oau.acc_in [17] \gen_group[7].u_oau.acc_in [17:0] }, B=19'0100000000000000000, Y=\gen_group[7].u_oau.lo [18:0]
+      New connections: \gen_group[7].u_oau.lo [31:19] = { \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] \gen_group[7].u_oau.lo [18] }
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:121$295:
+      Old ports: A={ \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [34:0] }, B=48'000000000000000000000000000000000000000000000000, Y=\gen_group[1].u_dg.gen_dsp[0].u_dsp.c
+      New ports: A={ \gen_group[0].u_oau.acc_in [47] \gen_group[0].u_oau.acc_in [34:0] }, B=36'000000000000000000000000000000000000, Y=\gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35:0]
+      New connections: \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47:36] = { \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [35] }
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:121$321:
+      Old ports: A={ \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [34:0] }, B=48'000000000000000000000000000000000000000000000000, Y=\gen_group[5].u_dg.gen_dsp[0].u_dsp.c
+      New ports: A={ \gen_group[4].u_oau.acc_in [47] \gen_group[4].u_oau.acc_in [34:0] }, B=36'000000000000000000000000000000000000, Y=\gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35:0]
+      New connections: \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47:36] = { \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [35] }
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:125$317:
+      Old ports: A={ \gen_group[3].u_oau.diff [47] \gen_group[3].u_oau.diff [47] \gen_group[3].u_oau.diff [47:18] }, B=0, Y=\H_in[4]
+      New ports: A=\gen_group[3].u_oau.diff [47:18], B=30'000000000000000000000000000000, Y=\H_in[4] [29:0]
+      New connections: \H_in[4] [31:30] = { \H_in[4] [29] \H_in[4] [29] }
+  Optimizing cells in module \vpu.
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:123$315:
+      Old ports: A=\gen_group[3].u_oau.lo, B=0, Y=\L_in[4]
+      New ports: A=\gen_group[3].u_oau.lo [18:0], B=19'0000000000000000000, Y=\L_in[4] [18:0]
+      New connections: \L_in[4] [31:19] = { \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] \L_in[4] [18] }
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:125$323:
+      Old ports: A=\H_in[4], B=0, Y=\H_in[5]
+      New ports: A=\H_in[4] [29:0], B=30'000000000000000000000000000000, Y=\H_in[5] [29:0]
+      New connections: \H_in[5] [31:30] = { \H_in[5] [29] \H_in[5] [29] }
+  Optimizing cells in module \vpu.
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:123$322:
+      Old ports: A=\L_in[4], B=0, Y=\L_in[5]
+      New ports: A=\L_in[4] [18:0], B=19'0000000000000000000, Y=\L_in[5] [18:0]
+      New connections: \L_in[5] [31:19] = { \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] \L_in[5] [18] }
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:125$329:
+      Old ports: A=\H_in[5], B=0, Y=\H_in[6]
+      New ports: A=\H_in[5] [29:0], B=30'000000000000000000000000000000, Y=\H_in[6] [29:0]
+      New connections: \H_in[6] [31:30] = { \H_in[6] [29] \H_in[6] [29] }
+  Optimizing cells in module \vpu.
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:123$328:
+      Old ports: A=\L_in[5], B=0, Y=\L_in[6]
+      New ports: A=\L_in[5] [18:0], B=19'0000000000000000000, Y=\L_in[6] [18:0]
+      New connections: \L_in[6] [31:19] = { \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] \L_in[6] [18] }
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:125$335:
+      Old ports: A=\H_in[6], B=0, Y=\H_in[7]
+      New ports: A=\H_in[6] [29:0], B=30'000000000000000000000000000000, Y=\H_in[7] [29:0]
+      New connections: \H_in[7] [31:30] = { \H_in[7] [29] \H_in[7] [29] }
+  Optimizing cells in module \vpu.
+    Consolidated identical input bits for $mux cell $ternary$reports/timing/vpu_K8.v:123$334:
+      Old ports: A=\L_in[6], B=0, Y=\L_in[7]
+      New ports: A=\L_in[6] [18:0], B=19'0000000000000000000, Y=\L_in[7] [18:0]
+      New connections: \L_in[7] [31:19] = { \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] \L_in[7] [18] }
+  Optimizing cells in module \vpu.
+Performed a total of 18 changes.
+
+8.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.20.6. Executing OPT_SHARE pass.
+
+8.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+8.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \vpu..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~54 debug messages>
+
+8.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \vpu.
+Performed a total of 0 changes.
+
+8.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+Removed a total of 0 cells.
+
+8.20.14. Executing OPT_SHARE pass.
+
+8.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+
+8.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.20.18. Finished OPT passes. (There is nothing left to do.)
+
+8.21. Executing TECHMAP pass (map to technology primitives).
+
+8.21.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+8.21.2. Continuing TECHMAP pass.
+Using template $paramod$constmap:e06a0a1adb0f8985cfbbf8ba025518fcec6d3b16$paramod$3bc42dccc683f8adaddd1d2d9861164873fa59f0\_90_shift_shiftx for cells of type $shiftx.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$2653f68ddb8eab7b1907b4a20767b72a824a7a36\_90_alu for cells of type $alu.
+Using template $paramod$ac4c6b82a7817a17c618ef5ca95a87d082bed138\_90_alu for cells of type $alu.
+Using template $paramod$26b3563f93a316657ddc1ad09b8a8d4fc5dc778e\_90_alu for cells of type $alu.
+Using template $paramod$5eb8af986f5347da1e0a51da5001a5a859dba7e6\_90_alu for cells of type $alu.
+Using template $paramod$a67ac8ddb5da06838c1c40284453d87def091ca7\_90_alu for cells of type $alu.
+Using template $paramod$703fbbb6d25ac6133395150f88dc94ba22787d01\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add { \gen_group[1].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[1].u_dsp.a } * \w [31:24] (27x8 bits, signed)
+  add { \gen_group[1].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[1].u_dg.gen_dsp[0].u_dsp.a } * \w [23:16] (27x8 bits, signed)
+  add { \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[1].u_dg.gen_dsp[0].u_dsp.c [34:0] } (48 bits, signed)
+Using extmapper simplemap for cells of type $eq.
+  add { \gen_group[7].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[1].u_dsp.a } * \w [127:120] (27x8 bits, signed)
+  add { \gen_group[7].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[7].u_dg.gen_dsp[0].u_dsp.a } * \w [119:112] (27x8 bits, signed)
+  add \gen_group[7].u_dg.gen_dsp[0].u_dsp.c (48 bits, signed)
+  add { \gen_group[4].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[0].u_dsp.a } * \w [71:64] (27x8 bits, signed)
+  add { \gen_group[4].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[4].u_dg.gen_dsp[1].u_dsp.a } * \w [79:72] (27x8 bits, signed)
+  add { \gen_group[6].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[1].u_dsp.a } * \w [111:104] (27x8 bits, signed)
+  add { \gen_group[6].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[6].u_dg.gen_dsp[0].u_dsp.a } * \w [103:96] (27x8 bits, signed)
+  add \gen_group[6].u_dg.gen_dsp[0].u_dsp.c (48 bits, signed)
+  add { \gen_group[5].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[1].u_dsp.a } * \w [95:88] (27x8 bits, signed)
+  add { \gen_group[5].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[5].u_dg.gen_dsp[0].u_dsp.a } * \w [87:80] (27x8 bits, signed)
+  add { \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [47] \gen_group[5].u_dg.gen_dsp[0].u_dsp.c [34:0] } (48 bits, signed)
+  add { \gen_group[0].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[0].u_dsp.a } * \w [7:0] (27x8 bits, signed)
+  add { \gen_group[0].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[0].u_dg.gen_dsp[1].u_dsp.a } * \w [15:8] (27x8 bits, signed)
+  add { \gen_group[3].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[1].u_dsp.a } * \w [63:56] (27x8 bits, signed)
+  add { \gen_group[3].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[3].u_dg.gen_dsp[0].u_dsp.a } * \w [55:48] (27x8 bits, signed)
+  add \gen_group[3].u_dg.gen_dsp[0].u_dsp.c (48 bits, signed)
+  add { \gen_group[2].u_dg.gen_dsp[1].u_dsp.packed_a [26:18] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[1].u_dsp.a } * \w [47:40] (27x8 bits, signed)
+  add { \gen_group[2].u_dg.gen_dsp[0].u_dsp.packed_a [26:18] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a [7] \gen_group[2].u_dg.gen_dsp[0].u_dsp.a } * \w [39:32] (27x8 bits, signed)
+  add \gen_group[2].u_dg.gen_dsp[0].u_dsp.c (48 bits, signed)
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000110000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000110000 for cells of type $fa.
+Using template $paramod$88aad6f8473fb7e4e5fbfb8335ddebad03429eaa\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100100 for cells of type $fa.
+Using template $paramod$9fb24bf0faa43f804d3c379242188667e42c235c\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100100 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~7488 debug messages>
+
+8.22. Executing OPT pass (performing simple optimizations).
+
+8.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+<suppressed ~13100 debug messages>
+
+8.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+<suppressed ~35043 debug messages>
+Removed a total of 11681 cells.
+
+8.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+Removed 5713 unused cells and 3076 unused wires.
+<suppressed ~5714 debug messages>
+
+8.22.5. Finished fast OPT passes.
+
+8.23. Executing ABC pass (technology mapping using ABC).
+
+8.23.1. Extracting gate netlist of module `\vpu' to `<abc-temp-dir>/input.blif'..
+Extracted 30100 gates and 30590 wires to a netlist network with 488 inputs and 441 outputs.
+
+8.23.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      240
+ABC RESULTS:            ANDNOT cells:    10679
+ABC RESULTS:               MUX cells:     1808
+ABC RESULTS:              NAND cells:      732
+ABC RESULTS:               NOR cells:     2419
+ABC RESULTS:               NOT cells:     1164
+ABC RESULTS:                OR cells:     4200
+ABC RESULTS:             ORNOT cells:      536
+ABC RESULTS:              XNOR cells:     3731
+ABC RESULTS:               XOR cells:     5270
+ABC RESULTS:        internal signals:    29661
+ABC RESULTS:           input signals:      488
+ABC RESULTS:          output signals:      441
+Removing temp directory.
+
+8.24. Executing OPT pass (performing simple optimizations).
+
+8.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module vpu.
+
+8.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\vpu'.
+<suppressed ~423 debug messages>
+Removed a total of 141 cells.
+
+8.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \vpu..
+Removed 0 unused cells and 5598 unused wires.
+<suppressed ~253 debug messages>
+
+8.24.5. Finished fast OPT passes.
+
+8.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `vpu'. Setting top module to vpu.
+
+8.25.1. Analyzing design hierarchy..
+Top module:  \vpu
+
+8.25.2. Analyzing design hierarchy..
+Top module:  \vpu
+Removed 0 unused modules.
+
+8.26. Printing statistics.
+
+=== vpu ===
+
+   Number of wires:              30532
+   Number of wire bits:          42024
+   Number of public wires:         315
+   Number of public wire bits:   11807
+   Number of ports:                 13
+   Number of port bits:           1067
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              30702
+     $_ANDNOT_                   10625
+     $_AND_                        240
+     $_MUX_                       1808
+     $_NAND_                       731
+     $_NOR_                       2412
+     $_NOT_                       1164
+     $_ORNOT_                      527
+     $_OR_                        4157
+     $_XNOR_                      3730
+     $_XOR_                       5244
+     $scopeinfo                     64
+
+8.27. Executing CHECK pass (checking for obvious problems).
+Checking module vpu...
+Found and reported 0 problems.
+
+9. Printing statistics.
+
+=== vpu ===
+
+   Number of wires:              30532
+   Number of wire bits:          42024
+   Number of public wires:         315
+   Number of public wire bits:   11807
+   Number of ports:                 13
+   Number of port bits:           1067
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              30702
+     $_ANDNOT_                   10625
+     $_AND_                        240
+     $_MUX_                       1808
+     $_NAND_                       731
+     $_NOR_                       2412
+     $_NOT_                       1164
+     $_ORNOT_                      527
+     $_OR_                        4157
+     $_XNOR_                      3730
+     $_XOR_                       5244
+     $scopeinfo                     64
+
+10. Executing LTP pass (find longest path).
+
+Longest topological path in vpu (length=144):
+    0: \sel_a [0]
+    1: $abc$62795$new_n932 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62798)
+    2: $abc$62795$new_n974 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62840)
+    3: $abc$62795$new_n975 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62841)
+    4: $abc$62795$new_n976 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62842)
+    5: $abc$62795$new_n1038 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62904)
+    6: $abc$62795$new_n1039 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62905)
+    7: $abc$62795$new_n1104 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62970)
+    8: $abc$62795$new_n1105 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62971)
+    9: $abc$62795$new_n1106 (via $abc$62795$auto$blifparse.cc:396:parse_blif$62972)
+   10: $abc$62795$new_n1199 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63065)
+   11: $abc$62795$new_n1200 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63066)
+   12: $abc$62795$new_n1201 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63067)
+   13: $abc$62795$new_n1303 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63169)
+   14: $abc$62795$new_n1304 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63170)
+   15: $abc$62795$new_n1305 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63171)
+   16: $abc$62795$new_n1431 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63297)
+   17: $abc$62795$new_n1432 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63298)
+   18: $abc$62795$new_n1433 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63299)
+   19: $abc$62795$new_n1548 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63414)
+   20: $abc$62795$new_n1549 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63415)
+   21: $abc$62795$new_n1550 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63416)
+   22: $abc$62795$new_n1649 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63515)
+   23: $abc$62795$new_n1650 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63516)
+   24: $abc$62795$new_n1651 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63517)
+   25: $abc$62795$new_n1740 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63606)
+   26: $abc$62795$new_n1741 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63607)
+   27: $abc$62795$new_n1900 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63766)
+   28: $abc$62795$new_n1901 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63767)
+   29: $abc$62795$new_n1905 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63771)
+   30: $abc$62795$new_n2024 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63890)
+   31: $abc$62795$new_n2025 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63891)
+   32: $abc$62795$new_n2069 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63935)
+   33: $abc$62795$new_n2070 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63936)
+   34: $abc$62795$new_n2071 (via $abc$62795$auto$blifparse.cc:396:parse_blif$63937)
+   35: $abc$62795$new_n3313 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65179)
+   36: $abc$62795$new_n3314 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65180)
+   37: $abc$62795$new_n3384 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65250)
+   38: $abc$62795$new_n3385 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65251)
+   39: $abc$62795$new_n3386 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65252)
+   40: $abc$62795$new_n3453 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65319)
+   41: $abc$62795$new_n3454 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65320)
+   42: $abc$62795$new_n3455 (via $abc$62795$auto$blifparse.cc:396:parse_blif$65321)
+   43: $abc$62795$new_n6276 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68142)
+   44: $abc$62795$new_n6277 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68143)
+   45: $abc$62795$new_n6278 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68144)
+   46: $abc$62795$new_n6701 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68567)
+   47: $abc$62795$new_n6702 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68568)
+   48: $abc$62795$new_n6703 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68569)
+   49: $abc$62795$new_n7088 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68954)
+   50: $abc$62795$new_n7089 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68955)
+   51: $abc$62795$new_n7090 (via $abc$62795$auto$blifparse.cc:396:parse_blif$68956)
+   52: $abc$62795$new_n7530 (via $abc$62795$auto$blifparse.cc:396:parse_blif$69396)
+   53: $abc$62795$new_n7531 (via $abc$62795$auto$blifparse.cc:396:parse_blif$69397)
+   54: $abc$62795$new_n7532 (via $abc$62795$auto$blifparse.cc:396:parse_blif$69398)
+   55: $abc$62795$new_n7983 (via $abc$62795$auto$blifparse.cc:396:parse_blif$69849)
+   56: $abc$62795$new_n7984 (via $abc$62795$auto$blifparse.cc:396:parse_blif$69850)
+   57: $abc$62795$new_n8997 (via $abc$62795$auto$blifparse.cc:396:parse_blif$70863)
+   58: $abc$62795$new_n8998 (via $abc$62795$auto$blifparse.cc:396:parse_blif$70864)
+   59: $abc$62795$new_n9001 (via $abc$62795$auto$blifparse.cc:396:parse_blif$70867)
+   60: $abc$62795$new_n9004 (via $abc$62795$auto$blifparse.cc:396:parse_blif$70870)
+   61: $abc$62795$new_n10073 (via $abc$62795$auto$blifparse.cc:396:parse_blif$71939)
+   62: $abc$62795$new_n10074 (via $abc$62795$auto$blifparse.cc:396:parse_blif$71940)
+   63: $abc$62795$new_n10533 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72399)
+   64: $abc$62795$new_n10534 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72400)
+   65: $abc$62795$new_n10535 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72401)
+   66: $abc$62795$new_n10536 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72402)
+   67: $abc$62795$new_n10539 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72405)
+   68: $abc$62795$new_n10953 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72819)
+   69: $abc$62795$new_n10954 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72820)
+   70: $abc$62795$new_n10955 (via $abc$62795$auto$blifparse.cc:396:parse_blif$72821)
+   71: $abc$62795$new_n11359 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73225)
+   72: $abc$62795$new_n11360 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73226)
+   73: $abc$62795$new_n11361 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73227)
+   74: $abc$62795$new_n11742 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73608)
+   75: $abc$62795$new_n11743 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73609)
+   76: $abc$62795$new_n11744 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73610)
+   77: $abc$62795$new_n12101 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73967)
+   78: $abc$62795$new_n12102 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73968)
+   79: $abc$62795$new_n12103 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73969)
+   80: $abc$62795$new_n12125 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73991)
+   81: $abc$62795$new_n12129 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73995)
+   82: $abc$62795$new_n12133 (via $abc$62795$auto$blifparse.cc:396:parse_blif$73999)
+   83: $abc$62795$new_n12137 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74003)
+   84: $abc$62795$new_n12469 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74335)
+   85: $abc$62795$new_n12472 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74338)
+   86: $abc$62795$new_n12475 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74341)
+   87: $abc$62795$new_n12478 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74344)
+   88: $abc$62795$new_n12479 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74345)
+   89: $abc$62795$new_n12480 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74346)
+   90: $abc$62795$new_n13027 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74893)
+   91: $abc$62795$new_n13028 (via $abc$62795$auto$blifparse.cc:396:parse_blif$74894)
+   92: $abc$62795$new_n13243 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75109)
+   93: $abc$62795$new_n13244 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75110)
+   94: $abc$62795$new_n13245 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75111)
+   95: $abc$62795$new_n13246 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75112)
+   96: $abc$62795$new_n13247 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75113)
+   97: $abc$62795$new_n13412 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75278)
+   98: $abc$62795$new_n13413 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75279)
+   99: $abc$62795$new_n13414 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75280)
+  100: $abc$62795$new_n13557 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75423)
+  101: $abc$62795$new_n13558 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75424)
+  102: $abc$62795$new_n13559 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75425)
+  103: $abc$62795$new_n13675 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75541)
+  104: $abc$62795$new_n13676 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75542)
+  105: $abc$62795$new_n13677 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75543)
+  106: $abc$62795$new_n13783 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75649)
+  107: $abc$62795$new_n13784 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75650)
+  108: $abc$62795$new_n13785 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75651)
+  109: $abc$62795$new_n13786 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75652)
+  110: $abc$62795$new_n13790 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75656)
+  111: $abc$62795$new_n13791 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75657)
+  112: $abc$62795$new_n13795 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75661)
+  113: $abc$62795$new_n13911 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75777)
+  114: $abc$62795$new_n13914 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75780)
+  115: $abc$62795$new_n13917 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75783)
+  116: $abc$62795$new_n13918 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75784)
+  117: $abc$62795$new_n13919 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75785)
+  118: $abc$62795$new_n14109 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75975)
+  119: $abc$62795$new_n14110 (via $abc$62795$auto$blifparse.cc:396:parse_blif$75976)
+  120: $abc$62795$new_n14194 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76060)
+  121: $abc$62795$new_n14195 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76061)
+  122: $abc$62795$new_n14196 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76062)
+  123: $abc$62795$new_n14197 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76063)
+  124: $abc$62795$new_n14301 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76167)
+  125: $abc$62795$new_n14304 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76170)
+  126: $abc$62795$new_n14305 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76171)
+  127: $abc$62795$new_n14306 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76172)
+  128: $abc$62795$new_n14386 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76252)
+  129: $abc$62795$new_n14387 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76253)
+  130: $abc$62795$new_n14388 (via $abc$62795$auto$blifparse.cc:396:parse_blif$76254)
+  131: $abc$62795$new_n21282 (via $abc$62795$auto$blifparse.cc:396:parse_blif$83148)
+  132: $abc$62795$new_n21283 (via $abc$62795$auto$blifparse.cc:396:parse_blif$83149)
+  133: $abc$62795$new_n25586 (via $abc$62795$auto$blifparse.cc:396:parse_blif$87452)
+  134: $abc$62795$new_n29906 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91772)
+  135: $abc$62795$new_n29907 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91773)
+  136: $abc$62795$new_n29964 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91830)
+  137: $abc$62795$new_n29967 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91833)
+  138: $abc$62795$new_n29968 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91834)
+  139: $abc$62795$new_n29969 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91835)
+  140: $abc$62795$new_n30023 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91889)
+  141: $abc$62795$new_n30024 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91890)
+  142: $abc$62795$new_n30026 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91892)
+  143: $abc$62795$new_n30027 (via $abc$62795$auto$blifparse.cc:396:parse_blif$91893)
+  144: \group_out_b [255] (via $abc$62795$auto$blifparse.cc:396:parse_blif$91894)
+
+End of script. Logfile hash: f8e7056db0, CPU: user 6.73s system 0.10s, MEM: 153.82 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 34% 1x abc (3 sec), 15% 19x opt_clean (1 sec), ...

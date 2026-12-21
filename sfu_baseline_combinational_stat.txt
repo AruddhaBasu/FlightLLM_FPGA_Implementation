@@ -1,0 +1,33 @@
+
+5. Printing statistics.
+
+=== sfu ===
+
+   Number of wires:              26011
+   Number of wire bits:         107312
+   Number of public wires:          17
+   Number of public wire bits:     353
+   Number of ports:                 10
+   Number of port bits:            231
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              46630
+     BUFG                            1
+     CARRY4                       2909
+     DSP48E2                        11
+     FDCE                          186
+     FDPE                            1
+     IBUF                          166
+     INV                          5693
+     LUT1                         8714
+     LUT2                         5315
+     LUT3                         8466
+     LUT4                         1185
+     LUT5                         1691
+     LUT6                         2345
+     MUXF7                        6013
+     MUXF8                        2697
+     MUXF9                        1172
+     OBUF                           65
+

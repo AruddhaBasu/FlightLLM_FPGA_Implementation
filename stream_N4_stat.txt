@@ -1,0 +1,31 @@
+
+10. Printing statistics.
+
+=== stream_core ===
+
+   Number of wires:               8219
+   Number of wire bits:         117437
+   Number of public wires:        3404
+   Number of public wire bits:   97925
+   Number of ports:                 12
+   Number of port bits:           1420
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              13013
+     $scopeinfo                    336
+     BUFG                            1
+     CARRY4                        535
+     DSP48E2                       128
+     FDCE                         3498
+     FDPE                            1
+     IBUF                         1159
+     INV                          3505
+     LUT2                         1107
+     LUT3                          796
+     LUT4                          764
+     LUT5                          111
+     LUT6                          571
+     MUXF7                         240
+     OBUF                          261
+

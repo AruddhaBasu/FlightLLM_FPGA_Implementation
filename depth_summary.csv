@@ -1,0 +1,9 @@
+tag,depth_cells,total_cells,combinational_cells,flip_flops
+vpu_K4,35,2359,2359,0
+vpu_K8,40,4992,4992,0
+vpu_K16,45,10398,10398,0
+vpu_pipe_K4,25,3499,2744,755
+vpu_pipe_K8,28,9417,6769,2648
+vpu_pipe_K16,28,27401,17949,9452
+sfu_d4,36,6503,6123,380
+sfu_pipe_d4,36,10171,8438,1733

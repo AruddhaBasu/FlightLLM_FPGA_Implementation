@@ -1,0 +1,32 @@
+
+11. Printing statistics.
+
+=== mpe ===
+
+   Number of wires:               3558
+   Number of wire bits:          37876
+   Number of public wires:         751
+   Number of public wire bits:   26375
+   Number of ports:                 13
+   Number of port bits:            853
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7390
+     $scopeinfo                    134
+     BUFG                            1
+     CARRY4                        388
+     DSP48E2                        32
+     FDCE                          256
+     IBUF                          597
+     INV                           256
+     LUT1                          568
+     LUT2                          424
+     LUT3                          124
+     LUT4                         1640
+     LUT5                          818
+     LUT6                          960
+     MUXF7                         880
+     MUXF8                          56
+     OBUF                          256
+

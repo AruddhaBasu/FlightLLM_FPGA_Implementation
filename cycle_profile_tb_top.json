@@ -1,0 +1,24 @@
+{
+  "total_cycles": 180,
+  "per_state": {
+    "IDLE": 10,
+    "LD_ISSUE": 2,
+    "LD_CAP": 2,
+    "LD_DEQ": 2,
+    "MV_GO": 1,
+    "MV_W1": 1,
+    "MV_W2": 1,
+    "MV_CAP": 1,
+    "MISC_GO": 1,
+    "MISC_WAIT": 143,
+    "ST_GO": 1,
+    "ADVANCE": 6,
+    "NEXT": 6,
+    "LD_REQ": 2,
+    "ST_REQ": 1
+  },
+  "ld_word_cycles_incl_handshake": 20,
+  "mv_tile_cycles_incl_handshake": 16,
+  "misc_cycles_incl_sfu": 156,
+  "st_cycles": 14
+}

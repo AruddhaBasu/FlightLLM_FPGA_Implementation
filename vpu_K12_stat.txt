@@ -1,0 +1,29 @@
+
+9. Printing statistics.
+
+=== vpu ===
+
+   Number of wires:               3692
+   Number of wire bits:          32017
+   Number of public wires:         588
+   Number of public wire bits:   20943
+   Number of ports:                 13
+   Number of port bits:           1567
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7711
+     $scopeinfo                     96
+     CARRY4                        489
+     DSP48E2                        24
+     IBUF                          735
+     LUT1                          600
+     LUT2                          332
+     LUT3                          234
+     LUT4                         1560
+     LUT5                          620
+     LUT6                          710
+     MUXF7                        1043
+     MUXF8                         436
+     OBUF                          832
+

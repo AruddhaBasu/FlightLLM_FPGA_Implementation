@@ -1,0 +1,404 @@
+
+21. Printing statistics.
+
+=== $paramod$23836ebfa00f84d8087e4ac724977282610bb539\slr_bridge ===
+
+   Number of wires:                522
+   Number of wire bits:           1550
+   Number of public wires:           6
+   Number of public wire bits:    1034
+   Number of ports:                  4
+   Number of port bits:            518
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1032
+     FDCE                          516
+     INV                           516
+
+=== $paramod$266384a37390d99a742da9e3de1933168539958a\mpe ===
+
+   Number of wires:                299
+   Number of wire bits:           2645
+   Number of public wires:          17
+   Number of public wire bits:    1365
+   Number of ports:                 13
+   Number of port bits:            853
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1090
+     $paramod$95b60b54ae648dc44123e7ae0692dba7dfa6f0b8\mpu      2
+     CARRY4                         64
+     FDCE                          256
+     INV                           256
+     LUT2                          256
+     LUT4                          256
+
+=== $paramod$339d7c44c8203f15120f68e418f4a9f6210f96e1\mmu ===
+
+   Number of wires:                 18
+   Number of wire bits:            950
+   Number of public wires:          15
+   Number of public wire bits:     885
+   Number of ports:                 14
+   Number of port bits:            629
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 74
+     $paramod\dequant\BW=s32'00000000000000000000000000001000     32
+     CARRY4                          8
+     FDCE                            1
+     INV                             1
+     LUT2                           32
+
+=== $paramod$33fc4f4ea5d5a42c871b3edcbf4f4a6d79a3e18d\slr_bridge ===
+
+   Number of wires:                  4
+   Number of wire bits:            582
+   Number of public wires:           4
+   Number of public wire bits:     582
+   Number of ports:                  4
+   Number of port bits:            582
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau ===
+
+   Number of wires:                 12
+   Number of wire bits:            440
+   Number of public wires:           9
+   Number of public wire bits:     338
+   Number of ports:                  3
+   Number of port bits:            112
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 47
+     CARRY4                         12
+     LUT3                            1
+     LUT4                            2
+     LUT5                            1
+     LUT6                           31
+
+=== $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group ===
+
+   Number of wires:                  8
+   Number of wire bits:            288
+   Number of public wires:           8
+   Number of public wire bits:     288
+   Number of ports:                  5
+   Number of port bits:            144
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac      2
+
+=== $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux ===
+
+   Number of wires:                 11
+   Number of wire bits:             99
+   Number of public wires:           3
+   Number of public wire bits:      75
+   Number of ports:                  3
+   Number of port bits:             75
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 24
+     LUT3                            8
+     LUT6                           16
+
+=== $paramod$95b60b54ae648dc44123e7ae0692dba7dfa6f0b8\mpu ===
+
+   Number of wires:                 11
+   Number of wire bits:            491
+   Number of public wires:          11
+   Number of public wire bits:     491
+   Number of ports:                 11
+   Number of port bits:            491
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$d36efd2b568f15a73fcc8c84d215993a00d5c617\vpu      2
+
+=== $paramod$b8411ff4af9344b0420d2217c2ab909a91046d95\slr_bridge ===
+
+   Number of wires:                586
+   Number of wire bits:           1742
+   Number of public wires:           6
+   Number of public wire bits:    1162
+   Number of ports:                  4
+   Number of port bits:            582
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1160
+     FDCE                          580
+     INV                           580
+
+=== $paramod$d36efd2b568f15a73fcc8c84d215993a00d5c617\vpu ===
+
+   Number of wires:                 79
+   Number of wire bits:           1927
+   Number of public wires:          79
+   Number of public wire bits:    1927
+   Number of ports:                 13
+   Number of port bits:            567
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                216
+     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau      4
+     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group      4
+     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux     16
+     LUT2                          192
+
+=== $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac ===
+
+   Number of wires:                 18
+   Number of wire bits:            547
+   Number of public wires:          11
+   Number of public wire bits:     361
+   Number of ports:                  6
+   Number of port bits:            121
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 72
+     CARRY4                         15
+     DSP48E2                         1
+     LUT2                            8
+     LUT3                           48
+
+=== $paramod$f0dcff5041493bbb68caf1051bf2907e0debd1a6\slr_bridge ===
+
+   Number of wires:                  4
+   Number of wire bits:            518
+   Number of public wires:           4
+   Number of public wire bits:     518
+   Number of ports:                  4
+   Number of port bits:            518
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\dequant\BW=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                 28
+   Number of wire bits:            129
+   Number of public wires:          11
+   Number of public wire bits:      65
+   Number of ports:                  7
+   Number of port bits:             29
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 31
+     DSP48E2                         1
+     FDCE                            8
+     INV                             8
+     LUT4                            8
+     LUT5                            1
+     LUT6                            1
+     MUXF7                           4
+
+=== $paramod\flightllm_core\PROG_DEPTH=s32'00000000000000000000000000010000 ===
+
+   Number of wires:               2074
+   Number of wire bits:           5478
+   Number of public wires:          47
+   Number of public wire bits:    2876
+   Number of ports:                 14
+   Number of port bits:            621
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4315
+     $paramod$266384a37390d99a742da9e3de1933168539958a\mpe      1
+     $paramod$339d7c44c8203f15120f68e418f4a9f6210f96e1\mmu      1
+     $paramod\instruction_scheduler\PROG_DEPTH=s32'00000000000000000000000000010000      1
+     $paramod\sfu\DIM=s32'00000000000000000000000000000100      1
+     FDCE                         1452
+     FDPE                            1
+     FDRE                          256
+     INV                          1453
+     LUT1                            6
+     LUT2                            9
+     LUT3                          449
+     LUT4                          518
+     LUT5                            4
+     LUT6                          139
+     MUXF7                          16
+     MUXF8                           6
+     MUXF9                           2
+
+=== $paramod\instruction_scheduler\PROG_DEPTH=s32'00000000000000000000000000010000 ===
+
+   Number of wires:               1298
+   Number of wire bits:           2818
+   Number of public wires:          31
+   Number of public wire bits:    1219
+   Number of ports:                 13
+   Number of port bits:            127
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2556
+     CARRY4                          1
+     FDCE                         1030
+     INV                          1032
+     LUT2                            4
+     LUT4                          100
+     LUT5                           16
+     LUT6                          272
+     MUXF7                         100
+     isa_decode                      1
+
+=== $paramod\sfu\DIM=s32'00000000000000000000000000000100 ===
+
+   Number of wires:               4646
+   Number of wire bits:          10901
+   Number of public wires:          31
+   Number of public wire bits:     631
+   Number of ports:                 10
+   Number of port bits:            231
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6311
+     CARRY4                        135
+     DSP48E2                         8
+     FDCE                          380
+     INV                           458
+     LUT1                          370
+     LUT2                          605
+     LUT3                          272
+     LUT4                          364
+     LUT5                          308
+     LUT6                          671
+     MUXF7                        1656
+     MUXF8                         771
+     MUXF9                         313
+
+=== $paramod\task_scheduler\CORE_NUM=s32'00000000000000000000000000000010 ===
+
+   Number of wires:                  9
+   Number of wire bits:             11
+   Number of public wires:           6
+   Number of public wire bits:       8
+   Number of ports:                  6
+   Number of port bits:              8
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     FDCE                            2
+     INV                             2
+     LUT4                            1
+
+=== flightllm_top ===
+
+   Number of wires:                 88
+   Number of wire bits:           6100
+   Number of public wires:          50
+   Number of public wire bits:    5496
+   Number of ports:                 11
+   Number of port bits:            363
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1818
+     $paramod$23836ebfa00f84d8087e4ac724977282610bb539\slr_bridge      1
+     $paramod$33fc4f4ea5d5a42c871b3edcbf4f4a6d79a3e18d\slr_bridge      1
+     $paramod$b8411ff4af9344b0420d2217c2ab909a91046d95\slr_bridge      1
+     $paramod$f0dcff5041493bbb68caf1051bf2907e0debd1a6\slr_bridge      1
+     $paramod\flightllm_core\PROG_DEPTH=s32'00000000000000000000000000010000      2
+     $paramod\task_scheduler\CORE_NUM=s32'00000000000000000000000000000010      1
+     BUFG                            1
+     CARRY4                         16
+     FDCE                            3
+     FDPE                            1
+     IBUF                          362
+     INV                             5
+     LUT2                          814
+     LUT3                            5
+     LUT4                            8
+     LUT5                          583
+     LUT6                            7
+     MUXF7                           3
+     MUXF8                           1
+     OBUF                            1
+     memory_controller               1
+
+=== isa_decode ===
+
+   Number of wires:                  5
+   Number of wire bits:            116
+   Number of public wires:           5
+   Number of public wire bits:     116
+   Number of ports:                  5
+   Number of port bits:            116
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== design hierarchy ===
+
+   flightllm_top                     1
+     $paramod$23836ebfa00f84d8087e4ac724977282610bb539\slr_bridge      1
+     $paramod$33fc4f4ea5d5a42c871b3edcbf4f4a6d79a3e18d\slr_bridge      1
+     $paramod$b8411ff4af9344b0420d2217c2ab909a91046d95\slr_bridge      1
+     $paramod$f0dcff5041493bbb68caf1051bf2907e0debd1a6\slr_bridge      1
+     $paramod\flightllm_core\PROG_DEPTH=s32'00000000000000000000000000010000      2
+       $paramod$266384a37390d99a742da9e3de1933168539958a\mpe      1
+         $paramod$95b60b54ae648dc44123e7ae0692dba7dfa6f0b8\mpu      2
+           $paramod$d36efd2b568f15a73fcc8c84d215993a00d5c617\vpu      2
+             $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau      4
+             $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group      4
+               $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac      2
+             $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux     16
+       $paramod$339d7c44c8203f15120f68e418f4a9f6210f96e1\mmu      1
+         $paramod\dequant\BW=s32'00000000000000000000000000001000     32
+       $paramod\instruction_scheduler\PROG_DEPTH=s32'00000000000000000000000000010000      1
+         isa_decode                  1
+       $paramod\sfu\DIM=s32'00000000000000000000000000000100      1
+     $paramod\task_scheduler\CORE_NUM=s32'00000000000000000000000000000010      1
+
+   Number of wires:              23561
+   Number of wire bits:         152931
+   Number of public wires:        3380
+   Number of public wire bits:   97260
+   Number of ports:               1791
+   Number of port bits:          41617
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              45326
+     BUFG                            1
+     CARRY4                       1776
+     DSP48E2                       144
+     FDCE                         7851
+     FDPE                            3
+     FDRE                          512
+     IBUF                          362
+     INV                          8015
+     LUT1                          752
+     LUT2                         4674
+     LUT3                         5575
+     LUT4                         3061
+     LUT5                         1335
+     LUT6                         5275
+     MUXF7                        3803
+     MUXF8                        1555
+     MUXF9                         630
+     OBUF                            1
+     memory_controller               1
+

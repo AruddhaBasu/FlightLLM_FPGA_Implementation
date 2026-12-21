@@ -1,0 +1,60 @@
+6. Executing LTP pass (find longest path).
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4404.Y [28] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4404.Y [28] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4404.Y [29] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30512.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30512.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30482.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [1] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30482.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30482.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3274.A [105] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30153.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3254.Y [1] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30153.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30153.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30739.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [15] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30739.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [15] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [8] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.CO [3] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30482.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [1] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30448.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [0] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30448.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [8] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [9] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.CO [3] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$29700.A [8] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30482.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [1] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30472.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30717.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30717.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30717.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [13] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$30717.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [8] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [9] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [10] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [2] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.CO [3] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$29700.A [8] in sfu
+Warning: Detected loop at $abc$29591$auto$blifparse.cc:535:parse_blif$29701.A [8] in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [2] in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [2] in sfu
+Warning: Detected loop at $auto$pmux2shiftx.cc:712:execute$3262.Y [2] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [8] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [9] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [10] in sfu
+Warning: Detected loop at $techmap3297$mul$reports/timing/sfu_dim4.v:236$232.Y [11] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$4371.B [2] in sfu

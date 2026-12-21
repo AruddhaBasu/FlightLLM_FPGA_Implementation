@@ -1,0 +1,5 @@
+tag,unit,LUT,FDRE,DSP48E2,CARRY,RAMB36,URAM288,cells
+vpu_k4,"VPU (K=4, 8 DSP48)",1149,0,8,115,0,0,2359
+mpe_4vpu,"MPE (4 VPUs, 32 DSP48)",4534,256,32,388,0,0,7390
+core_1,One computing core,3822,2912,37,160,0,0,12879
+top_2core_flat,"Top, 2 cores (memory = IP)",8177,5926,70,288,0,0,25000

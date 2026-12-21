@@ -1,0 +1,60 @@
+6. Executing LTP pass (find longest path).
+Warning: Detected loop at $auto$xilinx_dffopt.cc:347:execute$212836 in sfu
+Warning: Detected loop at $techmap178628$abc$154013$auto$blifparse.cc:535:parse_blif$159968.A [3] in sfu
+Warning: Detected loop at $techmap178628$abc$154013$auto$blifparse.cc:535:parse_blif$159968.A [3] in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163001.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163001.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38729.A [0] in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163125.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [8] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.CO [3] in sfu
+Warning: Detected loop at $techmap188032$abc$154013$auto$blifparse.cc:535:parse_blif$163013.A [2] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [8] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [9] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.CO [3] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.Y [0] in sfu
+Warning: Detected loop at $0$lookahead\out$34[63:0]$139 [47] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38729.A [0] in sfu
+Warning: Detected loop at $0$lookahead\out$34[63:0]$139 [15] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38729.A [0] in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163125.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163060.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163060.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38741.A [0] in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$162980.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38741.A [0] in sfu
+Warning: Detected loop at $0$lookahead\out$34[63:0]$139 [11] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38741.A [0] in sfu
+Warning: Detected loop at $techmap178628$abc$154013$auto$blifparse.cc:535:parse_blif$159968.A [3] in sfu
+Warning: Detected loop at $abc$154013$auto$blifparse.cc:535:parse_blif$163111.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f0 in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [8] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [9] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [10] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [2] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.CO [3] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.Y [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.Y [1] in sfu
+Warning: Detected loop at $techmap185647$abc$154013$auto$blifparse.cc:535:parse_blif$162817.A [1] in sfu
+Warning: Detected loop at $0$lookahead\out$34[63:0]$139 [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38771.A [0] in sfu
+Warning: Detected loop at $0$lookahead\out$34[63:0]$139 [60] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [8] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [9] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [10] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [11] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [0] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [1] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [2] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.B [3] in sfu
+Warning: Detected loop at $auto$alumacc.cc:495:replace_alu$38024.CO [7] in sfu
+Warning: Detected loop at $0$lookahead\out$34[63:0]$139 [62] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [8] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [9] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [10] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [11] in sfu
+Warning: Detected loop at $techmap23610$mul$reports/timing/sfu_comb_dim4.v:217$2317.Y [12] in sfu

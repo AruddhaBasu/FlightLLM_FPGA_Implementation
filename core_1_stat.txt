@@ -1,0 +1,35 @@
+
+19. Printing statistics.
+
+=== flightllm_core ===
+
+   Number of wires:               8664
+   Number of wire bits:          49156
+   Number of public wires:        1379
+   Number of public wire bits:   32899
+   Number of ports:                 14
+   Number of port bits:            621
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              12879
+     $scopeinfo                    171
+     BUFG                            1
+     CARRY4                        160
+     DSP48E2                        37
+     FDCE                         2655
+     FDPE                            1
+     FDRE                          256
+     IBUF                          330
+     INV                          2734
+     LUT1                          286
+     LUT2                          729
+     LUT3                          648
+     LUT4                          509
+     LUT5                          367
+     LUT6                         1283
+     MUXF7                        1485
+     MUXF8                         667
+     MUXF9                         269
+     OBUF                          291
+

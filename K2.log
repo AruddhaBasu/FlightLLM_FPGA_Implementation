@@ -1,0 +1,339 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+    read_verilog -sv -I rtl rtl/defs.vh rtl/dsp48_mac.v rtl/sparse_mux.v rtl/dsp_group.v rtl/oau.v rtl/vpu.v;
+    hierarchy -top vpu;
+    chparam -set K 2 vpu;
+    synth -flatten -top vpu;
+    tee -o reports/timing/K2_stat.txt stat;
+    tee -o reports/timing/K2_ltp.txt ltp -noff' --
+
+1. Executing Verilog-2005 frontend: rtl/defs.vh
+Parsing SystemVerilog input from `rtl/defs.vh' to AST representation.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/dsp48_mac.v
+Parsing SystemVerilog input from `rtl/dsp48_mac.v' to AST representation.
+Generating RTLIL representation for module `\dsp48_mac'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rtl/sparse_mux.v
+Parsing SystemVerilog input from `rtl/sparse_mux.v' to AST representation.
+Generating RTLIL representation for module `\sparse_mux'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: rtl/dsp_group.v
+Parsing SystemVerilog input from `rtl/dsp_group.v' to AST representation.
+Generating RTLIL representation for module `\dsp_group'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: rtl/oau.v
+Parsing SystemVerilog input from `rtl/oau.v' to AST representation.
+Generating RTLIL representation for module `\oau'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: rtl/vpu.v
+Parsing SystemVerilog input from `rtl/vpu.v' to AST representation.
+Generating RTLIL representation for module `\vpu'.
+Successfully finished Verilog frontend.
+
+7. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     \oau
+Used module:     \dsp_group
+Used module:         \dsp48_mac
+Used module:     \sparse_mux
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+
+7.2. Executing AST frontend in derive mode using pre-parsed AST for module `\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Generating RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Reprocessing module dsp_group because instantiated module $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac has become available.
+Generating RTLIL representation for module `\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+
+7.3. Executing AST frontend in derive mode using pre-parsed AST for module `\oau'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Generating RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+
+7.4. Executing AST frontend in derive mode using pre-parsed AST for module `\dsp_group'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Generating RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+
+7.5. Executing AST frontend in derive mode using pre-parsed AST for module `\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Generating RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Reprocessing module vpu because instantiated module $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau has become available.
+Generating RTLIL representation for module `\vpu'.
+
+7.6. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     \oau
+Used module:     \dsp_group
+Used module:         \dsp48_mac
+Used module:     \sparse_mux
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \PW = 48
+Parameter \LSPW = 18
+Parameter \ACCW = 32
+Found cached RTLIL representation for module `$paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau'.
+Parameter \SPD = 2
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+Parameter \MUXW = 8
+Parameter \AW = 8
+Found cached RTLIL representation for module `$paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux'.
+
+7.7. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         \dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+Parameter \AW = 8
+Parameter \WW = 8
+Parameter \PW = 48
+Parameter \SH = 18
+Found cached RTLIL representation for module `$paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac'.
+
+7.8. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+
+7.9. Analyzing design hierarchy..
+Top module:  \vpu
+Used module:     $paramod$36bd4aea3fb572ee038427c84789d38eee76e1a6\oau
+Used module:     $paramod$3cfdcd475e07752f987a79401293b98f0550ec58\dsp_group
+Used module:         $paramod$df838528a2ae1e4d67fd31b4baa18706d47d3cbc\dsp48_mac
+Used module:     $paramod$6b65c84d26f294d08b5cd12cf84786ef02e9a7cb\sparse_mux
+Removing unused module `\dsp_group'.
+Removing unused module `\oau'.
+Removing unused module `\sparse_mux'.
+Removing unused module `\dsp48_mac'.
+Removed 4 unused modules.
+Parameter \K = 2
+
+8. Executing AST frontend in derive mode using pre-parsed AST for module `\vpu'.
+Parameter \K = 2
+Generating RTLIL representation for module `$paramod\vpu\K=32'00000000000000000000000000000010'.
+rtl/vpu.v:85: Warning: Range [63:0] select out of bounds on signal `\pool_a': Setting 32 MSB bits to undef.
+rtl/vpu.v:87: Warning: Range [63:0] select out of bounds on signal `\pool_b': Setting 32 MSB bits to undef.
+rtl/vpu.v:85: Warning: Range [63:0] select out of bounds on signal `\pool_a': Setting 32 MSB bits to undef.
+rtl/vpu.v:87: Warning: Range [63:0] select out of bounds on signal `\pool_b': Setting 32 MSB bits to undef.
+rtl/vpu.v:85: Warning: Range [63:0] select out of bounds on signal `\pool_a': Setting 32 MSB bits to undef.
+rtl/vpu.v:87: Warning: Range [63:0] select out of bounds on signal `\pool_b': Setting 32 MSB bits to undef.
+rtl/vpu.v:85: Warning: Range [63:0] select out of bounds on signal `\pool_a': Setting 32 MSB bits to undef.
+rtl/vpu.v:87: Warning: Range [63:0] select out of bounds on signal `\pool_b': Setting 32 MSB bits to undef.
+
+9. Executing SYNTH pass.
+
+9.1. Executing HIERARCHY pass (managing design hierarchy).
+
+9.1.1. Analyzing design hierarchy..
+Top module:  \vpu
+ERROR: Module `\sparse_mux' referenced in module `\vpu' in cell `\gen_mux[0].u_mux_a' is not part of the design.

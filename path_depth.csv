@@ -1,0 +1,7 @@
+unit,param,dsp48_macs,longest_path_cells
+vpu,K4,8,35
+vpu,K8,16,40
+vpu,K12,24,41
+vpu,K16,32,45
+sfu,DIM4,0,722
+sfu,baseline_combinational,0,1132
